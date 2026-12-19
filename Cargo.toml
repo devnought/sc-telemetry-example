@@ -1,0 +1,15 @@
+[package]
+name = "sc-telemetry-example"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+anyhow = "1.0.105"
+clap = { version = "4.6.10", features = ["derive"] }
+prost = "0.14.6"
+tokio = { version = "1.54.2", features = ["rt-multi-thread"] }
+tonic = "0.14.11"
+tonic-prost = "0.14.11"
+
+[build-dependencies]
+tonic-prost-build = "0.14.11"
